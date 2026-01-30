@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>rem unit</title>
+    <style>
+
+    html { font-size: 16px; } /* setting root font size*/
+    div { font-size: 3rem; border: 1px solid black;}
+    #top-div { font-size:  2rem; color: red;  border: 1px solid red;}
+
+</style>
+</head>
+
+<body>
+     
+    <div>
+        rem is relative to the root element(html).<br>
+        if html font size is 16px, then:<br>
+        3rem = 3 x 16px = 48px<br>
+        2rem = 2x 16px = 32px<br>
+        Unlike em, rem does not inherit font size from its parents.
+    </div>
+
+     <div id="top-div">
+        this is a div with ID "top-div" where font-size is set to 2rem (32px).
+     </div>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>media query</title>
+    <style>
+        .wrapper {overflow: auto;}
+
+        #main {margin-left: 4px;}
+
+        .bg{background-color: yellow;}
+        #leftsidebar { 
+            float: none;
+            width: auto;
+        }
+
+        #menulist {
+            margin: 0;
+            padding: 0;
+
+        }
+
+        .menuitem {
+            background: pink;
+            border:1px solid black;
+            border-radius: 4px;
+            list-style-type: none ;
+            margin: 4px;
+            padding: 2px;
+        }
+
+        @media screen and (min-width:480px) {
+            #leftsidebar {width: 200px; float: left;}
+            /*main {margin: left 216px;}*/
+        }
+    </style>
+</head>
+<body class="bg" >
+    
+
+       <div class="=wrapper">
+         <div id="leftsidebar">
+            <ul id="menulist">
+                <li class="menuitem">Menu-item 1</li>
+                 <li class="menuitem">Menu-item 2</li>
+                <li class="menuitem">Menu-item 3</li>
+                <li class="menuitem">Menu-item 4</li>
+                <li class="menuitem">Menu-item 5</li>
+
+            </ul>
+         </div>
+         <div id="main">
+            <h1>iam the queen of my world and am very powerfull</h1>
+                <p> no one can beat me without my concern and i conquer the world with  my knowledge</p>
+
+         </div>
+       </div>
+</body>
+</html>

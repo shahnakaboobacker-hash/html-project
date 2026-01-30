@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>em units</title>
+    <style>
+        p {
+            font-size: 16px;
+            line-height: 2em;
+        }
+
+        div{
+            font-size: 30px;
+            border: 1px solid black;
+        }
+        span{
+            font-size: 0.5em;
+        }
+    </style>
+</head>
+<body>
+      <div>
+        <p>
+            explanation: 1em = current element's font size. <br>
+            line-height: 2em means twice the element's font size.
+        </p>
+      </div>
+      <div>
+        <span> span { font-size: 0.5em; } inside a <div> with font-size: 30px will be 0.5 x 30px =15px.</span>
+      </div>
+</body>
+</html>
